@@ -1,0 +1,7 @@
+.ipynb_checkpoints
+.Trash-0
+blood_cell_structured/
+bloodcell_data_clean/
+mlruns/
+model/
+mlflow.db

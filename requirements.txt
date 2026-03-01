@@ -1,0 +1,9 @@
+jupyterlab
+pandas
+matplotlib
+seaborn
+numpy
+scikit-learn
+mlflow
+tensorflow[and-cuda]
+split-folders
